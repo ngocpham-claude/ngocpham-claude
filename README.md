@@ -12,8 +12,6 @@ Growth Marketing Strategist with **3.0+ years** designing lifecycle campaigns an
 
 At **MoMo**, I own end-to-end CRM strategy — building segmentation frameworks, designing trigger-based lifecycle journeys, and translating behavioral insights into retention-driving playbooks across a multi-million user ecosystem.
 
-**Now targeting a regional strategy role** where lifecycle playbook development and cross-market execution drive measurable retention and engagement impact at scale.
-
 ## 🛠️ Core Skills
 
 **Growth & Strategy**
